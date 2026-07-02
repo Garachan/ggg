@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Portfolio<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content scroll-reveal">
+            <h1>Hey, I'm <span class="gradient-text">Chan Nyein Thant</span></h1>
+            <h2>I am a <span id="typing-text"></span><span class="cursor">|</span></h2>
+            <p>Crafting high-performance, visually stunning, and user-centric digital experiences.</p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Let's Talk</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">About Me</h2>
+            <div class="about-grid">
+                <div class="about-img-container scroll-reveal">
+                    <div class="about-img">
+                        <img src="photo_2026-06-30_23-42-11.jpg" alt="Profile Image">
+                    </div>
+                </div>
+                <div class="about-text scroll-reveal">
+                    <h3>Passionate Developer & Designer</h3>
+                    <p>I bridge the gap between complex backend logic and pixel-perfect frontend design. With a strong foundation in modern web technologies, I build scalable applications that deliver exceptional user experiences.</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://t.me/scynkt18" target="_blank"><i class="fab fa-telegram"></i></a>
+                        <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills section-padding">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-info">
+                        <span>Frontend Development</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" data-progress="90%"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-info">
+                        <span>Backend & Databases</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" data-progress="80%"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-info">
+                        <span>UI/UX Architecture</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" data-progress="85%"></div></div>
+                </div>
+                <div class="skill-card scroll-reveal">
+                    <div class="skill-info">
+                        <span>TypeScript & React</span>
+                        <span class="skill-percentage">75%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" data-progress="75%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card scroll-reveal">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&auto=format&fit=crop&q=80" alt="Project One">
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Dashboard</h3>
+                        <p>A sophisticated admin panel utilizing comprehensive metrics, reactive elements, and data visualization tools.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>D3.js</span>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card scroll-reveal">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=500&auto=format&fit=crop&q=80" alt="Project Two">
+                    </div>
+                    <div class="project-info">
+                        <h3>AI SaaS Landing Page</h3>
+                        <p>A conversion-optimized asset showcasing deep glow layouts, smooth graphics, and interactive modern designs.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS Grid</span>
+                            <span>GSAP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card scroll-reveal">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&auto=format&fit=crop&q=80" alt="Project Three">
+                    </div>
+                    <div class="project-info">
+                        <h3>Crypto Wallet Web App</h3>
+                        <p>A decentralized asset monitoring solution processing distributed APIs in real-time within strict interfaces.</p>
+                        <div class="project-tags">
+                            <span>Web3</span>
+                            <span>Node.js</span>
+                            <span>Chart.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Get In Touch</h2>
+            <div class="contact-container scroll-reveal">
+                <form id="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="Your full name">
+                        <span class="error-msg">Name is required.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="Your email address">
+                        <span class="error-msg">Please enter a valid email address.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Your message here..."></textarea>
+                        <span class="error-msg">Message cannot be empty.</span>
+                    </div>
+                    <button type="submit" class="btn primary-btn submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; Make By Chan Nyein Thant.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
